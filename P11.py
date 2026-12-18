@@ -5,7 +5,7 @@ def findComplement(self, num: int) -> int:
     while num > 0:
         bit = ~(num % 2)
 
-        if bit < 0:
+        if bit== -1:
             result = result + place
 
         num = num // 2
